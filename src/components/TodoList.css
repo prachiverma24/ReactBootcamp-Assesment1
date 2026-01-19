@@ -1,0 +1,25 @@
+.list {
+  margin-top: 20px;
+  background: rgba(255,255,255,0.02);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.list h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.list p {
+  color: #888;
+  padding: 8px 0;
+}
+
+.empty {
+  padding: 12px 8px;
+  color: #999;
+  font-style: italic;
+}

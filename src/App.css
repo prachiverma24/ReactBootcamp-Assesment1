@@ -1,0 +1,32 @@
+.app {
+  max-width: 720px;
+  margin: 28px auto;
+  padding: 20px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 14px;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.35);
+}
+
+h1 {
+  text-align: center;
+}
+
+.muted {
+  color: #aaa;
+  text-align: center;
+}
+
+.error {
+  color: #ff8a8a;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .app {
+    margin: 12px;
+    padding: 14px;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+}
